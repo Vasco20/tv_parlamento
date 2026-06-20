@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Parlamento Angola — Newsletter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================
+       HEADER
+       ============================ -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-logo">
+        <img src="image/logo.webp" alt="TV Parlamento Angola" class="logo-img">
+      </div>
+      <img src="image/tvparlamento.webp" alt="TV Parlamento" class="header-title-img">
+      <span class="header-edition">Edição Abril &middot; 96</span>
+    </div>
+  </header>
+
+  <div class="page-body">
+
+  <!-- ============================
+       HERO
+       ============================ -->
+  <section class="hero">
+    <!-- Substituir src pela imagem real: image/hero-bg.jpg -->
+    <div class="hero-image">
+      <img src="image/capa.webp" alt="Inauguração da TV Parlamento Angola">
+    </div>
+    <div class="hero-text">
+      <div class="hero-text-inner">
+        <h1>TV Parlamento Inaugurada — O Parlamento ao Alcance de Todos os Angolanos</h1>
+        <p>A inauguração do canal oficial da Assembleia Nacional de Angola marca um novo capítulo na transparência e democratização da informação parlamentar em todo o país.</p>
+        <a href="subpagina/noticia-inauguracao.html" class="btn btn-primary">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       DESTAQUES INFORMATIVOS
+       ============================ -->
+  <section class="section destaques">
+    <div class="container">
+      <h2 class="section-title">Destaques Informativos</h2>
+      <div class="cards-grid">
+
+        <a href="subpagina/noticia-1.html" class="card">
+          <!-- Imagem: image/noticia-1.jpg -->
+          <div class="card-image">
+            <img src="image/noticia-1.jpg" alt="Reforma do Sistema Judicial" onerror="this.style.display='none'">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Legislação</span>
+            <h3 class="card-title">Assembleia Nacional debate reforma do sistema judicial angolano</h3>
+            <span class="card-date">14 de Junho de 2026</span>
+          </div>
+        </a>
+
+        <a href="subpagina/noticia-2.html" class="card">
+          <!-- Imagem: image/noticia-2.jpg -->
+          <div class="card-image">
+            <img src="image/noticia-2.jpg" alt="Cooperação Parlamentar SADC" onerror="this.style.display='none'">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Internacional</span>
+            <h3 class="card-title">Angola reforça cooperação parlamentar com países da SADC</h3>
+            <span class="card-date">10 de Junho de 2026</span>
+          </div>
+        </a>
+
+        <a href="subpagina/noticia-3.html" class="card">
+          <!-- Imagem: image/noticia-3.jpg -->
+          <div class="card-image">
+            <img src="image/noticia-3.jpg" alt="Legislação Ambiental" onerror="this.style.display='none'">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Ambiente</span>
+            <h3 class="card-title">Deputados aprovam legislação sobre protecção ambiental e recursos naturais</h3>
+            <span class="card-date">7 de Junho de 2026</span>
+          </div>
+        </a>
+
+      </div>
+      <div class="ver-mais-wrapper">
+        <a href="subpagina/todos-destaques.html" class="btn btn-outline">Ver todos os destaques</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SABIA QUE?
+       ============================ -->
+  <section class="section sabia-que-section">
+    <div class="container">
+      <div class="sabia-que-card">
+        <span class="badge-tag">Sabia que?</span>
+        <p>A <strong>Assembleia Nacional de Angola</strong> é composta por <strong>220 deputados</strong> eleitos por sufrágio universal, directo e secreto, representando os cidadãos das 18 províncias do país. O mandato parlamentar tem a duração de <strong>5 anos</strong> e cabe à Assembleia legislar sobre matérias de interesse nacional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       VÍDEOS EM DESTAQUE
+       ============================ -->
+  <section class="section videos-section">
+    <div class="container">
+
+      <!-- Cabeçalho centrado -->
+      <div class="videos-section-header">
+        <span class="videos-section-badge">Vídeos</span>
+        <h2>Vídeos em Destaque</h2>
+        <p>Acompanhe os momentos mais importantes da Assembleia Nacional de Angola.</p>
+      </div>
+
+      <!-- Vídeo principal -->
+      <div class="vcard-featured">
+        <span class="vcard-destaque-badge">Destaque</span>
+        <div class="vcard-featured-media">
+          <div class="vcard-featured-thumb" id="featuredThumb" onclick="loadFeaturedVideo()">
+            <img src="https://img.youtube.com/vi/-I_RnTUWdCQ/maxresdefault.jpg" alt="Inauguração da TV Parlamento Angola">
+            <div class="vcard-featured-play">
+              <span class="vcard-play-circle">&#9654;</span>
+            </div>
+          </div>
+          <iframe id="featuredIframe" src="" title="TV Parlamento Angola — Inauguração" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- Subheader "Mais vídeos" -->
+      <div class="vmore-header">
+        <span>Mais vídeos para você</span>
+        <a href="https://www.youtube.com/@TVPARLAMENTOANGOLA" target="_blank" rel="noopener" class="vmore-link">Ver todos ›</a>
+      </div>
+
+      <!-- 3 vídeos menores em carousel -->
+      <div class="vcarousel-wrap">
+        <div class="vcarousel-track" id="vcarouselTrack">
+
+          <a href="https://www.youtube.com/watch?v=JdtTgFSNm3Q" target="_blank" rel="noopener" class="vcard-small">
+            <div class="vcard-small-thumb">
+              <img src="https://img.youtube.com/vi/JdtTgFSNm3Q/maxresdefault.jpg" alt="Parlamento Aberto — Escola Primária José Martí">
+              <div class="vcard-play-btn">&#9654;</div>
+            </div>
+            <div class="vcard-small-body">
+              <h4>Parlamento Aberto: PAN interage com alunos da Escola Primária José Martí</h4>
+              <span class="vcard-cat">Parlamento Aberto</span>
+            </div>
+          </a>
+
+          <a href="https://www.youtube.com/watch?v=LpbrJQgBHxo" target="_blank" rel="noopener" class="vcard-small">
+            <div class="vcard-small-thumb">
+              <img src="https://img.youtube.com/vi/LpbrJQgBHxo/maxresdefault.jpg" alt="Tomada de Posse Secretário Geral">
+              <div class="vcard-play-btn">&#9654;</div>
+            </div>
+            <div class="vcard-small-body">
+              <h4>Tomada de Posse do Secretário Geral da Assembleia Nacional</h4>
+              <span class="vcard-cat">Protocolo</span>
+            </div>
+          </a>
+
+          <a href="https://www.youtube.com/watch?v=GXoEs3wvXLA" target="_blank" rel="noopener" class="vcard-small">
+            <div class="vcard-small-thumb">
+              <img src="https://img.youtube.com/vi/GXoEs3wvXLA/maxresdefault.jpg" alt="9.ª Reunião Plenária Ordinária">
+              <div class="vcard-play-btn">&#9654;</div>
+            </div>
+            <div class="vcard-small-body">
+              <h4>9.ª Reunião Plenária Ordinária da 4.ª Sessão Legislativa da V Legislatura</h4>
+              <span class="vcard-cat">Plenária</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Dots do carousel (visíveis em mobile) -->
+      <div class="carousel-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       DADOS DO PARLAMENTO
+       ============================ -->
+  <section class="section dados-section">
+    <div class="container">
+
+      <div class="dados-header">
+        <span class="dados-badge">Números</span>
+        <h2>Composição da Assembleia Nacional</h2>
+        <p>Distribuição dos 220 deputados eleitos nas eleições gerais de 2022</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="dados-stats">
+        <div class="dados-stat">
+          <span class="dados-num">220</span>
+          <span class="dados-label">Deputados</span>
+        </div>
+        <div class="dados-stat">
+          <span class="dados-num">5</span>
+          <span class="dados-label">Partidos</span>
+        </div>
+        <div class="dados-stat">
+          <span class="dados-num">18</span>
+          <span class="dados-label">Províncias</span>
+        </div>
+        <div class="dados-stat">
+          <span class="dados-num">V</span>
+          <span class="dados-label">Legislatura</span>
+        </div>
+      </div>
+
+      <!-- Stacked bar -->
+      <div class="dados-composicao">
+        <div class="stacked-bar">
+          <div class="stacked-seg" style="flex: 124; background: #C8102E;" title="MPLA — 124"></div>
+          <div class="stacked-seg" style="flex: 90;  background: #1D4ED8;" title="UNITA — 90"></div>
+          <div class="stacked-seg" style="flex: 2;   background: #D97706;" title="PRS — 2"></div>
+          <div class="stacked-seg" style="flex: 2;   background: #059669;" title="FNLA — 2"></div>
+          <div class="stacked-seg" style="flex: 2;   background: #7C3AED;" title="APN — 2"></div>
+        </div>
+        <div class="dados-legend">
+          <span class="legend-item"><span class="legend-dot" style="background:#C8102E"></span>MPLA — 124 (56%)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#1D4ED8"></span>UNITA — 90 (41%)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#D97706"></span>PRS — 2 (1%)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#059669"></span>FNLA — 2 (1%)</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#7C3AED"></span>APN — 2 (1%)</span>
+        </div>
+      </div>
+
+      <!-- Barras por partido -->
+      <div class="partidos-list">
+
+        <div class="partido-row">
+          <div class="partido-info">
+            <span class="partido-sigla" style="color:#C8102E">MPLA</span>
+            <span class="partido-nome-full">Movimento Popular de Libertação de Angola</span>
+          </div>
+          <div class="partido-bar-wrap">
+            <div class="partido-bar" style="width:56.4%; background:#C8102E"></div>
+          </div>
+          <span class="partido-count">124</span>
+        </div>
+
+        <div class="partido-row">
+          <div class="partido-info">
+            <span class="partido-sigla" style="color:#1D4ED8">UNITA</span>
+            <span class="partido-nome-full">União Nacional para a Independência Total de Angola</span>
+          </div>
+          <div class="partido-bar-wrap">
+            <div class="partido-bar" style="width:40.9%; background:#1D4ED8"></div>
+          </div>
+          <span class="partido-count">90</span>
+        </div>
+
+        <div class="partido-row">
+          <div class="partido-info">
+            <span class="partido-sigla" style="color:#D97706">PRS</span>
+            <span class="partido-nome-full">Partido de Renovação Social</span>
+          </div>
+          <div class="partido-bar-wrap">
+            <div class="partido-bar" style="width:2.5%; background:#D97706"></div>
+          </div>
+          <span class="partido-count">2</span>
+        </div>
+
+        <div class="partido-row">
+          <div class="partido-info">
+            <span class="partido-sigla" style="color:#059669">FNLA</span>
+            <span class="partido-nome-full">Frente Nacional de Libertação de Angola</span>
+          </div>
+          <div class="partido-bar-wrap">
+            <div class="partido-bar" style="width:2.5%; background:#059669"></div>
+          </div>
+          <span class="partido-count">2</span>
+        </div>
+
+        <div class="partido-row">
+          <div class="partido-info">
+            <span class="partido-sigla" style="color:#7C3AED">APN</span>
+            <span class="partido-nome-full">Aliança Patriótica Nacional</span>
+          </div>
+          <div class="partido-bar-wrap">
+            <div class="partido-bar" style="width:2.5%; background:#7C3AED"></div>
+          </div>
+          <span class="partido-count">2</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       PRESIDENTE DA ASSEMBLEIA
+       ============================ -->
+  <section class="section presidente-section">
+    <div class="container">
+      <div class="presidente-content">
+        <div class="presidente-photo">
+          <!-- Foto: image/presidente.webp -->
+          <img src="image/presidente.webp" alt="Presidente da Assembleia Nacional de Angola" onerror="this.style.display='none'">
+        </div>
+        <div class="presidente-info">
+          <span class="presidente-label">Presidente da Assembleia Nacional de Angola</span>
+          <h2>Adão Francisco Correia de Almeida</h2>
+          <blockquote>
+            "Nascido em Luanda a 13 de Maio de 1979, licenciado e mestre em Direito pela Universidade Agostinho Neto, com percurso académico, político e institucional que o conduziu à presidência da Assembleia Nacional — órgão supremo do poder legislativo angolano."
+          </blockquote>
+          <a href="subpagina/presidente.html" class="btn btn-outline">Conhecer mais</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER / CONTACTOS
+       ============================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand footer-col">
+          <div class="logo-mark">TVP</div>
+          <p class="footer-brand-name">TV Parlamento Angola</p>
+          <p>O canal oficial da Assembleia Nacional de Angola, dedicado à transparência e ao acompanhamento da actividade legislativa.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Parlamento</h4>
+          <ul>
+            <li><a href="https://parlamento.ao" target="_blank" rel="noopener">Assembleia Nacional</a></li>
+            <li><a href="#">Sessões Plenárias</a></li>
+            <li><a href="#">Comissões de Trabalho</a></li>
+            <li><a href="#">Deputados</a></li>
+            <li><a href="#">Legislação</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>TV Parlamento</h4>
+          <ul>
+            <li><a href="https://www.youtube.com/@TVPARLAMENTOANGOLA" target="_blank" rel="noopener">Transmissão ao Vivo</a></li>
+            <li><a href="#">Arquivo de Vídeos</a></li>
+            <li><a href="subpagina/todos-destaques.html">Destaques Informativos</a></li>
+            <li><a href="#">Newsletter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contactos</h4>
+          <address>
+            <p>Cidade Alta, Luanda<br>República de Angola</p>
+            <p><a href="tel:+2442220000000">+244 222 000 000</a></p>
+            <p><a href="mailto:geral@parlamento.ao">geral@parlamento.ao</a></p>
+          </address>
+          <div class="social-links">
+            <a href="https://www.youtube.com/@TVPARLAMENTOANGOLA" target="_blank" rel="noopener">YouTube</a>
+            <a href="#" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" target="_blank" rel="noopener">X (Twitter)</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Assembleia Nacional de Angola · TV Parlamento. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  </div><!-- /page-body -->
+
+  <script>
+    function loadFeaturedVideo() {
+      document.getElementById('featuredThumb').style.display = 'none';
+      var iframe = document.getElementById('featuredIframe');
+      iframe.src = 'https://www.youtube.com/embed/-I_RnTUWdCQ?autoplay=1&rel=0&modestbranding=1';
+      iframe.style.display = 'block';
+    }
+
+    const track = document.getElementById('vcarouselTrack');
+    const dots = document.querySelectorAll('.dot');
+    if (track && dots.length) {
+      track.addEventListener('scroll', () => {
+        const pct = track.scrollLeft / (track.scrollWidth - track.clientWidth || 1);
+        const idx = Math.round(pct * (dots.length - 1));
+        dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+      }, { passive: true });
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          const i = +dot.dataset.index;
+          const card = track.querySelector('.vcard-small');
+          if (card) track.scrollTo({ left: i * (card.offsetWidth + 20), behavior: 'smooth' });
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>
